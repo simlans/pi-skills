@@ -1,0 +1,20 @@
+# Ignore Pi agent directories
+.pi/
+.pi/**/*
+input-history.jsonl
+
+# Common ignore patterns
+node_modules/
+.DS_Store
+*.log
+*.env
+
+# IDE specific
+tmp/
+out/
+.idea/
+.vscode/
+
+# Build artifacts
+dist/
+build/
